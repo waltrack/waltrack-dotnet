@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>Waltrack</AssemblyName>
+    <RootNamespace>Waltrack</RootNamespace>
+    <PackageId>Waltrack</PackageId>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <Title>Waltrack .NET SDK</Title>
+    <Authors>Waltrack</Authors>
+    <Company>Waltrack</Company>
+    <Copyright>Copyright (c) 2026 Waltrack</Copyright>
+    <Description>Official .NET SDK for the Waltrack Walmart price tracking API.</Description>
+    <PackageTags>walmart;price-tracking;price-history;walmart-price-tracker;api;sdk;waltrack</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://www.waltrack.dev</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/waltrack/waltrack-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Link="README.md" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" Link="LICENSE" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Waltrack.Tests" />
+  </ItemGroup>
+</Project>
