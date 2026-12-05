@@ -4,7 +4,7 @@
     <AssemblyName>Waltrack</AssemblyName>
     <RootNamespace>Waltrack</RootNamespace>
     <PackageId>Waltrack</PackageId>
-    <VersionPrefix>0.1.0</VersionPrefix>
+    <VersionPrefix>0.3.0</VersionPrefix>
     <Title>Waltrack .NET SDK</Title>
     <Authors>Waltrack</Authors>
     <Company>Waltrack</Company>

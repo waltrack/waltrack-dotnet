@@ -168,7 +168,7 @@ public sealed class SearchWalmartParams : IWaltrackParams
 public sealed class TrackProductParams : IWaltrackParams
 {
     /// <summary>
-    /// item ID (17835006350) or Walmart product link
+    /// item ID (17835006350) or Walmart product link.
     /// </summary>
     public required string Product { get; init; }
 
@@ -219,7 +219,7 @@ public sealed class UpdateProductParams : IWaltrackParams
     public double? TargetPrice { get; init; }
 
     /// <summary>
-    /// Minutes between two checks (1440 = daily). Checks faster than daily need a plan or a credit pack: every 60 minutes with a pack or Starter, 30 with Pro, 5 with Business. Default: 1440.
+    /// Minutes between two checks (1440 = daily). Checks faster than daily need a plan or a credit pack: every 60 minutes with a pack or Starter, 30 with Pro, 5 with Business.
     /// </summary>
     public long? IntervalMinutes { get; init; }
 
@@ -229,7 +229,7 @@ public sealed class UpdateProductParams : IWaltrackParams
     public bool? AlertOnDrop { get; init; }
 
     /// <summary>
-    /// Stop checking (and charging) for now; false resumes
+    /// Stop checking (and charging) for now; false resumes, unless our team paused it (paused_by_team)
     /// </summary>
     public bool? Paused { get; init; }
 

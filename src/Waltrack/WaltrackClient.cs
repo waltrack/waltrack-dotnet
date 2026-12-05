@@ -18,7 +18,7 @@ public sealed partial class WaltrackClient : IDisposable
     public const string ApiKeyEnvironmentVariable = "WALTRACK_API_KEY";
 
     /// <summary>SDK version sent in the User-Agent header.</summary>
-    public const string Version = "0.1.0";
+    public const string Version = "0.3.0";
 
     /// <summary>Default client-side deadline per request.</summary>
     public static readonly TimeSpan DefaultTimeout = TimeSpan.FromSeconds(120);

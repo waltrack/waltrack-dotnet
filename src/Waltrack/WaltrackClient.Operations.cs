@@ -38,7 +38,7 @@ public sealed partial class WaltrackClient
         CallAsync("get_account", null, options, cancellationToken);
 
     /// <summary>
-    /// Price history of any item ID. Every price Waltrack read for an item ID on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A history of more than 5000 points is thinned evenly, keeping its first and l…
+    /// Price history of any item ID. Every price Waltrack read for an item ID on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A price the store gave in another currency than the marketplace's isn't part…
     /// </summary>
     /// <remarks><c>GET /history</c></remarks>
     /// <param name="parameters">Endpoint parameters.</param>
